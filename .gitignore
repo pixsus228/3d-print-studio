@@ -1,0 +1,12 @@
+﻿.env
+secret.key
+credentials.json
+credentials.py
+*.local
+.venv/
+__pycache__/
+node_modules/
+dist/
+.firebase/
+temp_models/
+*.txt
